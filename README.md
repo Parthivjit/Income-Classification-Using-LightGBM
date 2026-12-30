@@ -15,9 +15,6 @@ Predicting whether a person earns more than $50,000 a year from US census data, 
 - **Main drivers:** capital income, age, education and family status
 - High earners are found less often among women (74%) than among men (80%), so the model should not be used for decisions about individuals
 
-![Evaluation](images/evaluation.png)
-![Feature importance](images/feature_importance.png)
-![Income by category](images/categorical_features.png)
 
 ## Workflow
 
